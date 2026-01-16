@@ -1,0 +1,268 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Elite Travel</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h1>Elite Travel</h1>
+                    <p class="tagline">Luxury Flight Specialists</p>
+                </div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li class="dropdown">
+                            <a href="destinations.html" class="dropdown-toggle">
+                                Destinations <span class="arrow">▼</span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a href="destinations.html#paris">Paris, France</a></li>
+                                <li><a href="destinations.html#london">London, UK</a></li>
+                                <li><a href="destinations.html#tokyo">Tokyo, Japan</a></li>
+                                <li><a href="destinations.html#dubai">Dubai, UAE</a></li>
+                                <li><a href="destinations.html#singapore">Singapore</a></li>
+                                <li><a href="destinations.html#sydney">Sydney, Australia</a></li>
+                                <li><a href="destinations.html#rome">Rome, Italy</a></li>
+                                <li><a href="destinations.html#bangkok">Bangkok, Thailand</a></li>
+                                <li><a href="destinations.html#doha">Doha, Qatar</a></li>
+                                <li><a href="destinations.html#auckland">Auckland, New Zealand</a></li>
+                                <li class="view-all"><a href="destinations.html">View All Destinations →</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html" class="active">Contact</a></li>
+                    </ul>
+                    <button class="mobile-toggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Get in touch with our luxury travel experts</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h2>Send Us a Message</h2>
+                    <p>Fill out the form below and one of our travel specialists will get back to you within 24 hours.</p>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="contactName">Full Name *</label>
+                            <input type="text" id="contactName" name="fullName" required placeholder="John Doe">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address *</label>
+                            <input type="email" id="contactEmail" name="email" required placeholder="john@example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactPhone">Phone Number *</label>
+                            <input type="tel" id="contactPhone" name="phone" required placeholder="+1 (555) 123-4567">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactSubject">Subject *</label>
+                            <select id="contactSubject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="Flight Inquiry">Flight Inquiry</option>
+                                <option value="Booking Assistance">Booking Assistance</option>
+                                <option value="Existing Reservation">Existing Reservation</option>
+                                <option value="General Question">General Question</option>
+                                <option value="Feedback">Feedback</option>
+                                <option value="Partnership Inquiry">Partnership Inquiry</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactMessage">Your Message *</label>
+                            <textarea id="contactMessage" name="message" rows="6" required placeholder="Tell us about your travel needs..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="newsletter" id="contactNewsletter">
+                                <span>Subscribe to our newsletter for exclusive deals and travel tips</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                        
+                        <div id="contactFormMessage" class="form-message"></div>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="contact-info-container">
+                    <h2>Get In Touch</h2>
+                    
+                    <div class="contact-info-card">
+                        <div class="info-icon">📞</div>
+                        <div class="info-content">
+                            <h4>Phone</h4>
+                            <p><a href="tel:+18006803591">(800) 680-3591</a></p>
+                            <p class="info-note">Toll-free within USA</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="info-icon">✉️</div>
+                        <div class="info-content">
+                            <h4>Email</h4>
+                            <p><a href="mailto:info@elitetravel.com">info@elitetravel.com</a></p>
+                            <p class="info-note">We respond within 24 hours</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="info-icon">📍</div>
+                        <div class="info-content">
+                            <h4>Office Address</h4>
+                            <p>123 Travel Plaza, Suite 100<br>San Francisco, CA 94102<br>United States</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="info-icon">🕒</div>
+                        <div class="info-content">
+                            <h4>Business Hours</h4>
+                            <p><strong>Monday - Friday:</strong><br>6:00 AM - 5:00 PM PST</p>
+                            <p><strong>Saturday - Sunday:</strong><br>9:00 AM - 5:00 PM PST</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h4>Follow Us</h4>
+                        <div class="social-icons">
+                            <a href="#" aria-label="Facebook">📘</a>
+                            <a href="#" aria-label="Twitter">🐦</a>
+                            <a href="#" aria-label="Instagram">📷</a>
+                            <a href="#" aria-label="LinkedIn">💼</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div class="faq-section">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h4>How do I get a quote?</h4>
+                        <p>Simply fill out our flight inquiry form on the homepage or contact page, and one of our specialists will provide you with a detailed quote within a few hours.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Are your prices really lower?</h4>
+                        <p>Yes! We have exclusive contracts with airlines and consolidators that allow us to offer significantly discounted rates on luxury cabins that you won't find elsewhere.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>How quickly can you book a flight?</h4>
+                        <p>We can process bookings within hours, and we specialize in last-minute luxury travel arrangements. Contact us for urgent travel needs.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Do you charge booking fees?</h4>
+                        <p>Our service fees are included in the quoted price. What you see is what you pay—no hidden fees or surprise charges.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Can you help with complex itineraries?</h4>
+                        <p>Absolutely! Our experts specialize in multi-city trips, round-the-world tickets, and complex routing. We'll create the perfect itinerary for your needs.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>What if I need to change my booking?</h4>
+                        <p>Your dedicated advisor will assist with any changes. We'll work with the airline on your behalf to handle modifications, cancellations, or rebooking.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section (Placeholder) -->
+    <section class="map-section">
+        <div class="container">
+            <h2>Visit Our Office</h2>
+            <div class="map-placeholder">
+                <p>📍 123 Travel Plaza, Suite 100, San Francisco, CA 94102</p>
+                <p>Located in the heart of San Francisco's financial district</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Prefer to Speak Directly?</h2>
+            <p>Our travel specialists are standing by to help you plan your luxury journey</p>
+            <div class="cta-buttons">
+                <a href="tel:+18006803591" class="btn btn-primary">Call Now</a>
+                <a href="index.html" class="btn btn-outline">Get a Quote Online</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Elite Travel</h3>
+                    <p>Your trusted partner for discounted luxury flights worldwide. Experience world-class service at exceptional prices.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">First Class Flights</a></li>
+                        <li><a href="#">Business Class Flights</a></li>
+                        <li><a href="#">Group Travel</a></li>
+                        <li><a href="#">Last Minute Deals</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li>📞 (800) 680-3591</li>
+                        <li>✉️ info@elitetravel.com</li>
+                        <li>📍 123 Travel Plaza, Suite 100<br>San Francisco, CA 94102</li>
+                        <li>🕒 Mon-Fri: 6am-5pm PST<br>Sat-Sun: 9am-5pm PST</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Elite Travel. All Rights Reserved. | Seller of Travel License: ST-12345</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
